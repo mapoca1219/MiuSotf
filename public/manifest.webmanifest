@@ -1,0 +1,10 @@
+{
+  "name": "Belo Shield & Puente",
+  "short_name": "Belo Shield",
+  "description": "Seguridad extrema, remesas inteligentes y finanzas sin banco.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#4F46E5",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
